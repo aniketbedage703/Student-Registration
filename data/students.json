@@ -1,0 +1,30 @@
+[
+  {
+    "registration_id": "DEMO-REG-1001",
+    "student_name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "course": "Bachelor of Science in Computer Science",
+    "registration_status": "Submitted"
+  },
+  {
+    "registration_id": "DEMO-REG-1002",
+    "student_name": "Diya Patel",
+    "email": "diya.patel@example.com",
+    "course": "Bachelor of Arts in English",
+    "registration_status": "Under Review"
+  },
+  {
+    "registration_id": "DEMO-REG-1003",
+    "student_name": "Kabir Rao",
+    "email": "kabir.rao@example.com",
+    "course": "Bachelor of Business Administration",
+    "registration_status": "Approved"
+  },
+  {
+    "registration_id": "DEMO-REG-1004",
+    "student_name": "Meera Iyer",
+    "email": "meera.iyer@example.com",
+    "course": "Bachelor of Science in Computer Science",
+    "registration_status": "Rejected"
+  }
+]

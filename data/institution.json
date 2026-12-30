@@ -1,0 +1,30 @@
+{
+  "institution_name": "Northstar Learning Centre (Demonstration)",
+  "contact_details": {
+    "email": "admissions@example.edu",
+    "phone": "+91 80000 00000"
+  },
+  "address": "10 Sample Avenue, Demo District, Bengaluru, Karnataka 560001, India",
+  "registration_instructions": [
+    "Complete all required personal, academic, and contact fields.",
+    "Choose a course from the available demonstration courses.",
+    "Submit the form and save the registration ID shown on the confirmation screen.",
+    "Use the registration ID on the View Registration page to check the demonstration status."
+  ],
+  "required_documents": [
+    "Recent passport-size photograph",
+    "Proof of date of birth",
+    "Higher secondary marksheet",
+    "School or college leaving certificate"
+  ],
+  "registration_form_guidance": {
+    "required_fields": "All fields in the demonstration registration form are required.",
+    "email": "Enter a valid email address. The same email cannot be used for another registration during the current backend session.",
+    "indian_mobile_number": "Enter a 10-digit Indian mobile number beginning with a digit from 6 to 9. An optional +91 country code is accepted.",
+    "date_of_birth": "The date of birth must be in the past.",
+    "percentage": "Enter a percentage from 0 to 100.",
+    "cgpa": "Enter a CGPA from 0 to 10.",
+    "identifiers": "A demonstration registration ID and student ID are generated after successful submission."
+  },
+  "general_eligibility_information": "These demonstration courses require completion of higher secondary education. The Computer Science course additionally lists Mathematics as an eligibility requirement. This sample information is not an official admission policy."
+}

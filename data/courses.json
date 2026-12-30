@@ -1,0 +1,23 @@
+[
+  {
+    "course_id": "DEMO-BSC-CS",
+    "course_name": "Bachelor of Science in Computer Science",
+    "duration": "3 years",
+    "eligibility": "Completion of higher secondary education with Mathematics.",
+    "description": "A demonstration undergraduate course covering programming, computing fundamentals, and software development."
+  },
+  {
+    "course_id": "DEMO-BA-ENG",
+    "course_name": "Bachelor of Arts in English",
+    "duration": "3 years",
+    "eligibility": "Completion of higher secondary education.",
+    "description": "A demonstration undergraduate course in English language, literature, and communication."
+  },
+  {
+    "course_id": "DEMO-BBA",
+    "course_name": "Bachelor of Business Administration",
+    "duration": "3 years",
+    "eligibility": "Completion of higher secondary education.",
+    "description": "A demonstration undergraduate course introducing business, management, and organizational studies."
+  }
+]
