@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12345b">
+  <meta name="description" content="A simple student registration and information portal demonstration.">
+  <title>Northstar Student Portal | Demonstration</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Northstar Student Portal home">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>Northstar <small>Student Portal</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="register.html">Student Registration</a>
+      <a href="view-registration.html">View Registration</a><a href="#assistant">AI Assistant</a>
+      <a href="#about">About Us</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">A clearer start to your next chapter</p>
+        <h1>Your future starts with a simple first step.</h1>
+        <p class="hero-copy">Explore demonstration courses, complete your student registration, and get helpful guidance along the way.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="register.html">Register now <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="view-registration.html">Check registration</a>
+        </div>
+        <p class="demo-note"><span aria-hidden="true">ⓘ</span> This is a demonstration portal. Sample courses, records, and statuses are not official.</p>
+      </div>
+      <aside class="hero-card" aria-label="Registration overview">
+        <span class="card-kicker">Your registration journey</span>
+        <ol class="journey-list">
+          <li><span>01</span><div><strong>Choose a course</strong><small>Explore the available options</small></div></li>
+          <li><span>02</span><div><strong>Complete your details</strong><small>Personal and academic information</small></div></li>
+          <li><span>03</span><div><strong>Save your registration ID</strong><small>Use it to check your demo status</small></div></li>
+        </ol>
+        <a class="text-link" href="register.html">Start your registration <span aria-hidden="true">→</span></a>
+      </aside>
+    </section>
+
+    <section class="section section-tinted" id="features">
+      <div class="section-heading"><p class="eyebrow">Designed around you</p><h2>A simpler way to get started</h2><p>Find the essentials in one friendly, easy-to-use portal.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">01</span><h3>Clear registration</h3><p>A guided form helps you provide personal, academic, and contact information.</p></article>
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">02</span><h3>Know your status</h3><p>Look up a demonstration registration using the ID provided after submission.</p></article>
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">03</span><h3>Helpful AI assistant</h3><p>Ask about the registration process, courses, form fields, and sample requirements.</p></article>
+      </div>
+    </section>
+
+    <section class="section course-section">
+      <div class="section-heading section-heading-row"><div><p class="eyebrow">Find your direction</p><h2>Explore sample courses</h2><p>Course details are fictional examples for this demonstration.</p></div><a class="text-link" href="register.html">Browse registration form →</a></div>
+      <div id="course-list" class="course-grid" aria-live="polite"><p class="muted">Loading demonstration courses…</p></div>
+    </section>
+
+    <section id="assistant" class="section assistant-section">
+      <div class="assistant-intro"><p class="eyebrow">Here to help</p><h2>Ask the student assistant</h2><p>Get guidance on the registration process, form fields, sample courses, eligibility information, and required documents.</p><p class="demo-note">AI answers use only the approved demonstration information. The assistant may be unavailable if its service is not configured.</p></div>
+      <div class="chat-panel">
+        <div class="chat-header"><div><strong>Student Assistant</strong><small>Registration help · Demonstration</small></div><button id="clear-chat" class="button button-quiet button-small" type="button">Clear chat</button></div>
+        <div id="chat-history" class="chat-history" role="log" aria-live="polite" aria-relevant="additions">
+          <div class="chat-message assistant-message"><p>Hello! I can help with registration steps, available courses, eligibility, and required documents. What would you like to know?</p></div>
+        </div>
+        <div class="suggested-questions" aria-label="Suggested questions">
+          <button type="button" data-question="What documents are required?">What documents are required?</button>
+          <button type="button" data-question="What courses are available?">Available courses</button>
+          <button type="button" data-question="How do I check my registration status?">Check my status</button>
+        </div>
+        <form id="chat-form" class="chat-form">
+          <label class="visually-hidden" for="chat-input">Ask a registration question</label>
+          <input id="chat-input" name="question" maxlength="2000" placeholder="Ask a registration question…" required>
+          <button class="button button-primary" type="submit">Send</button>
+        </form>
+        <p id="chat-status" class="form-hint" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div><p class="eyebrow">About this portal</p><h2>Guidance for your first step</h2></div>
+      <div><p>This student registration portal is a demonstration project that shows how students can explore courses, submit a registration form, and look up a sample registration status.</p><p>Submitted registrations are held temporarily in server memory and are cleared when the backend restarts. This portal is not affiliated with a real institution, and its sample decisions are not official.</p></div>
+    </section>
+
+    <section id="contact" class="contact-strip">
+      <div><p class="eyebrow">Demonstration information</p><h2>Need a hand?</h2><p>Contact details below are fictional sample information.</p></div>
+      <address><strong>Northstar Learning Centre (Demonstration)</strong><br>10 Sample Avenue, Demo District, Bengaluru, India<br><a href="mailto:admissions@example.edu">admissions@example.edu</a><br><a href="tel:+918000000000">+91 80000 00000</a></address>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-light" href="#home"><span class="brand-mark" aria-hidden="true">N</span><span>Northstar <small>Student Portal</small></span></a><p>Fictional demonstration portal · Not an official institution website</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12345b">
+  <title>Student Registration | Northstar Demonstration Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">N</span><span>Northstar <small>Student Portal</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="index.html#home">Home</a><a aria-current="page" href="register.html">Student Registration</a><a href="view-registration.html">View Registration</a><a href="index.html#assistant">AI Assistant</a><a href="index.html#about">About Us</a><a href="index.html#contact">Contact</a></nav>
+  </header>
+  <main class="page-main">
+    <section class="page-intro"><p class="eyebrow">Student registration</p><h1>Tell us a little about yourself</h1><p>Complete the details below to create a demonstration registration. Fields marked <span class="required-mark">*</span> are required.</p><p class="notice"><strong>Demonstration only:</strong> this portal is not an official admission application. Your details are stored temporarily in memory.</p></section>
+    <section id="registration-form-section" class="form-card">
+      <form id="registration-form">
+        <fieldset><legend>Personal information</legend><div class="form-grid">
+          <label>Full name <span class="required-mark">*</span><input name="full_name" autocomplete="name" minlength="2" maxlength="100" required></label>
+          <label>Date of birth <span class="required-mark">*</span><input name="date_of_birth" type="date" required></label>
+          <label>Gender <span class="required-mark">*</span><select name="gender" required><option value="">Select an option</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Prefer not to say</option></select></label>
+          <label>Email address <span class="required-mark">*</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label>Mobile number <span class="required-mark">*</span><input name="mobile_number" type="tel" inputmode="tel" autocomplete="tel" pattern="(?:\+91[\s\-]?)?[6-9][0-9]{9}" placeholder="10-digit Indian mobile number" required><small>Enter a 10-digit Indian mobile number.</small></label>
+          <label class="full-width">Address <span class="required-mark">*</span><textarea name="address" autocomplete="street-address" rows="3" minlength="5" maxlength="500" required></textarea></label>
+        </div></fieldset>
+        <fieldset><legend>Academic information</legend><div class="form-grid">
+          <label>Student ID<input name="student_id_display" value="Generated after submission" readonly aria-describedby="student-id-hint"><small id="student-id-hint">A demo ID is generated when you submit.</small></label>
+          <label>Previous qualification <span class="required-mark">*</span><input name="previous_qualification" placeholder="e.g., Higher Secondary" maxlength="100" required></label>
+          <label>School / college name <span class="required-mark">*</span><input name="school_college_name" maxlength="150" required></label>
+          <label>Passing year <span class="required-mark">*</span><input name="passing_year" type="number" min="1950" max="2099" inputmode="numeric" required></label>
+          <div class="score-controls"><label>Score type <span class="required-mark">*</span><select name="score_type" id="score-type" required><option value="Percentage">Percentage</option><option value="CGPA">CGPA (out of 10)</option></select></label><label>Percentage / CGPA <span class="required-mark">*</span><input name="academic_score" id="academic-score" type="number" min="0" max="100" step="0.01" required></label></div>
+          <label>Course applying for <span class="required-mark">*</span><select name="course_applying_for" id="course-select" required><option value="">Loading demonstration courses…</option></select></label>
+          <label>Academic year <span class="required-mark">*</span><select name="academic_year" required><option value="">Select academic year</option></select></label>
+        </div></fieldset>
+        <fieldset><legend>Additional information</legend><div class="form-grid">
+          <label>Parent / guardian name <span class="required-mark">*</span><input name="parent_guardian_name" maxlength="100" required></label>
+          <label>Parent contact number <span class="required-mark">*</span><input name="parent_contact_number" type="tel" inputmode="tel" pattern="(?:\+91[\s\-]?)?[6-9][0-9]{9}" placeholder="10-digit Indian mobile number" required></label>
+          <label>Emergency contact number <span class="required-mark">*</span><input name="emergency_contact_number" type="tel" inputmode="tel" pattern="(?:\+91[\s\-]?)?[6-9][0-9]{9}" placeholder="10-digit Indian mobile number" required></label>
+        </div></fieldset>
+        <p id="registration-message" class="form-message" role="alert" aria-live="polite"></p>
+        <div class="button-row form-actions"><button class="button button-primary" type="submit">Submit registration</button><button class="button button-secondary" type="reset">Reset form</button></div>
+      </form>
+    </section>
+    <section id="registration-confirmation" class="confirmation-card" hidden aria-live="polite">
+      <span class="success-icon" aria-hidden="true">✓</span><p class="eyebrow">Submission complete</p><h2>Your demonstration registration is submitted</h2><p id="confirmation-message"></p>
+      <dl id="receipt-details" class="receipt-grid"></dl><p class="notice">This is a demonstration status, not an official admission decision. Save your registration ID to look up this record while the server is running.</p>
+      <div class="button-row"><button id="print-receipt" class="button button-primary" type="button">Print registration receipt</button><button id="new-registration" class="button button-secondary" type="button">Start a new registration</button></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-light" href="index.html"><span class="brand-mark" aria-hidden="true">N</span><span>Northstar <small>Student Portal</small></span></a><p>Fictional demonstration portal · Not an official institution website</p><a href="index.html">Home</a></footer>
+</body>
+</html>

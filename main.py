@@ -1,6 +1,7 @@
 """FastAPI application for the student registration demonstration."""
 
 import json
+import logging
 import secrets
 from pathlib import Path
 from threading import Lock
@@ -24,6 +25,7 @@ from models import (
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 REGISTRATION_STATUSES = ("Submitted", "Under Review", "Approved", "Rejected")
+logger = logging.getLogger(__name__)
 
 
 def load_json_file(filename: str):
@@ -145,8 +147,15 @@ def chat(request: ChatRequest):
     return ChatResponse(answer=answer, ai_available=ai_available)
 
 
-app.mount(
-    "/site",
-    StaticFiles(directory=BASE_DIR.parent / "frontend", html=True),
-    name="site",
+FRONTEND_DIR = next(
+    (
+        path
+        for path in (BASE_DIR.parent / "frontend", BASE_DIR / "frontend")
+        if path.is_dir()
+    ),
+    None,
 )
+if FRONTEND_DIR is not None:
+    app.mount("/site", StaticFiles(directory=FRONTEND_DIR, html=True), name="site")
+else:
+    logger.warning("Frontend directory not found; starting in API-only mode.")
